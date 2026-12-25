@@ -23,7 +23,7 @@
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
-        <PackageReference Include="FluentAssertions" Version="8.11.0">
+        <PackageReference Include="FluentAssertions" Version="8.12.0">
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
         <PackageReference Include="PowerShellStandard.Library" Version="5.1.1">
