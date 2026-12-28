@@ -1,6 +1,7 @@
 ﻿### ChangeLog
 
 #### Unreleased
+- **Breaking:** .NET 8 and PowerShell 7.4 are no longer supported. Use PowerShell 7.6 or later (.NET 10). Windows PowerShell 5.1 with .NET Framework 4.7.2 stays.
 - Upgrade PgpCore to 8.0.0 and adopt its AES-256, SHA-256, ZIP compression, and 3072-bit key defaults.
 - Report key IDs, fingerprints, strength, creation time, and key state from `Get-PGPKeyInfo`.
 - Map PgpCore typed failures to actionable PowerShell error categories.

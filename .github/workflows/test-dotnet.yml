@@ -14,7 +14,7 @@ on:
             - v2-speedygonzales
 
 env:
-    DOTNET_VERSION: '8.x'
+    DOTNET_VERSION: '10.x'
     BUILD_CONFIGURATION: 'Release'
 
 jobs:
@@ -39,7 +39,7 @@ jobs:
               run: dotnet build Sources/PSPGP.sln --configuration ${{ env.BUILD_CONFIGURATION }} --no-restore
 
             - name: Run tests
-              run: dotnet test Sources/PSPGP.Tests/PSPGP.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --no-build --verbosity normal --logger trx --collect:"XPlat Code Coverage"
+              run: dotnet test Sources/PSPGP.Tests/PSPGP.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --no-build --verbosity normal --logger trx --collect:"XPlat Code Coverage"
 
             - name: Upload test results
               uses: actions/upload-artifact@v7
@@ -81,7 +81,7 @@ jobs:
               run: dotnet build Sources/PSPGP.sln --configuration ${{ env.BUILD_CONFIGURATION }} --no-restore
 
             - name: Run tests
-              run: dotnet test Sources/PSPGP.Tests/PSPGP.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --no-build --verbosity normal --logger trx --collect:"XPlat Code Coverage"
+              run: dotnet test Sources/PSPGP.Tests/PSPGP.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --no-build --verbosity normal --logger trx --collect:"XPlat Code Coverage"
 
             - name: Upload test results
               uses: actions/upload-artifact@v7
@@ -123,7 +123,7 @@ jobs:
               run: dotnet build Sources/PSPGP.sln --configuration ${{ env.BUILD_CONFIGURATION }} --no-restore
 
             - name: Run tests
-              run: dotnet test Sources/PSPGP.Tests/PSPGP.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --no-build --verbosity normal --logger trx --collect:"XPlat Code Coverage"
+              run: dotnet test Sources/PSPGP.Tests/PSPGP.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --no-build --verbosity normal --logger trx --collect:"XPlat Code Coverage"
 
             - name: Upload test results
               uses: actions/upload-artifact@v7
