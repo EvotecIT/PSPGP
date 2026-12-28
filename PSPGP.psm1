@@ -15,8 +15,8 @@ $PowerForgeDevelopmentBinaryRoot = [IO.Path]::GetFullPath([IO.Path]::Combine($PS
 $PowerForgeDevelopmentBinaryMode = 'Environment'
 $PowerForgeDevelopmentBinaryEnvironmentVariable = 'PSPGP_DEVELOPMENT'
 $PowerForgeDevelopmentConfigurationEnvironmentVariable = 'PSPGP_DEVELOPMENT_CONFIGURATION'
-$PowerForgeDevelopmentCoreFrameworks = @('net8.0', 'net472')
-$PowerForgeDevelopmentDesktopFrameworks = @('net472', 'net8.0')
+$PowerForgeDevelopmentCoreFrameworks = @('net10.0', 'net472')
+$PowerForgeDevelopmentDesktopFrameworks = @('net472', 'net10.0')
 $PowerForgeDevelopmentUseAssemblyLoadContext = $true
 $PowerForgeDevelopmentEnabled = $false
 if ($PowerForgeDevelopmentBinaryMode -eq 'Auto') {

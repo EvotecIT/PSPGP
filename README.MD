@@ -77,9 +77,9 @@ That's it. Whenever there's a new version, you run the command, and you can enjo
 
 ## IMPORTANT
 
-PSPGP supports Windows PowerShell 5.1 and PowerShell 7+.
+PSPGP supports Windows PowerShell 5.1 and PowerShell 7.6+.
 
-On Windows PowerShell 5.1, the module requires **.NET Framework 4.7.2** or newer. On PowerShell 7+, the module works cross-platform on Windows, Linux, and macOS.
+On Windows PowerShell 5.1, the module requires **.NET Framework 4.7.2** or newer. On PowerShell 7.6+, the module works cross-platform on Windows, Linux, and macOS.
 
 PgpCore 8 also provides typed errors for invalid key material, wrong passphrases, missing keys, unsupported input, and integrity failures. PSPGP maps these to PowerShell error categories such as `InvalidData`, `AuthenticationError`, `ObjectNotFound`, and `SecurityError`, making `try`/`catch` and `$Error` inspection more useful.
 
@@ -253,6 +253,6 @@ The build uses PSPublishModule 3.0.153 or later. Its default mode builds artifac
 ./PSPGP.Tests.ps1 -ModulePath './Artefacts/Unpacked/PSPGP/PSPGP.psd1'
 ```
 
-Tests use Pester 5.7.1 and exercise the packaged module on Windows PowerShell 5.1 and PowerShell 7. CI also runs that same artifact on Linux and macOS. The package contains .NET Framework 4.7.2 and .NET 8 binaries, supporting Windows PowerShell 5.1 and PowerShell 7.4 or later. PowerShell Core uses the shared loader's assembly isolation to avoid conflicts with other modules' PGP dependencies.
+Tests use Pester 5.7.1 and exercise the packaged module on Windows PowerShell 5.1 and PowerShell 7.6 or later. CI also runs that same artifact on Linux and macOS. The package contains .NET Framework 4.7.2 and .NET 10 binaries, supporting Windows PowerShell 5.1 and PowerShell 7.6 or later. PowerShell Core uses the shared loader's assembly isolation to avoid conflicts with other modules' PGP dependencies.
 
 The source bootstrapper loads development binaries only when `PSPGP_DEVELOPMENT=true`. Set `PSPGP_DEVELOPMENT_CONFIGURATION` to choose `Debug` or `Release`. Command help is generated from C# XML documentation; regenerate it through the build's `Documentation` mode.
